@@ -1,0 +1,1 @@
+-keep class uk.co.dbak91.fastfiles.LocalFileProvider { *; }
