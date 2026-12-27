@@ -11,8 +11,8 @@ android {
         applicationId = "uk.co.dbak91.fastfiles"
         minSdk = 26
         targetSdk = 36
-        versionCode = 7
-        versionName = "2.1.2"
+        versionCode = 8
+        versionName = "2.1.3"
     }
 
     signingConfigs {
@@ -31,12 +31,9 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = true
-            isShrinkResources = true
-            proguardFiles(
-                getDefaultProguardFile("proguard-android-optimize.txt"),
-                "proguard-rules.pro"
-            )
+            // Keep open-source bytecode and resource paths unobfuscated for AV transparency.
+            isMinifyEnabled = false
+            isShrinkResources = false
             signingConfig = signingConfigs.findByName("release")
         }
     }
