@@ -85,7 +85,9 @@ class MainActivity : Activity() {
     private var emptyRef: TextView? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        Dbak91Splash.restoreTheme(this)
         super.onCreate(savedInstanceState)
+        Dbak91Splash.restoreBackground(this)
         rootContainer = FrameLayout(this)
         setContentView(rootContainer)
 

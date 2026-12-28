@@ -17,6 +17,7 @@
 
         <activity
             android:name=".MainActivity"
+            android:theme="@style/dbak91_splash_theme"
             android:exported="true"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|uiMode|keyboardHidden">
             <intent-filter>
