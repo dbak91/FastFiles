@@ -11,8 +11,8 @@ android {
         applicationId = "uk.co.dbak91.fastfiles"
         minSdk = 26
         targetSdk = 36
-        versionCode = 9
-        versionName = "2.1.4"
+        versionCode = 10
+        versionName = "2.1.5"
     }
 
     signingConfigs {
