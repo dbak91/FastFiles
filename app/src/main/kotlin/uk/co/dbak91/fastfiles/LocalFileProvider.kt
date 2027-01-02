@@ -85,6 +85,7 @@ class LocalFileProvider : ContentProvider() {
 
         fun mimeTypeFor(fileName: String): String {
             val ext = fileName.substringAfterLast('.', "").lowercase()
+            if (ext == "apk") return "application/vnd.android.package-archive"
             if (ext.isNotEmpty()) {
                 MimeTypeMap.getSingleton().getMimeTypeFromExtension(ext)?.let { return it }
             }
